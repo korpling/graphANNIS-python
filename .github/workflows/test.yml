@@ -13,14 +13,14 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v1
     - name: Chache pip dependencies
-      uses: actions/cache@v2
+      uses: actions/cache@v4
       with:
         path: ~/.cache/pip
         key: ${{ runner.os }}-pip-${{ hashFiles('**/setup.py') }}
         restore-keys: |
           ${{ runner.os }}-pip-
     - name: Chache GUM corpus
-      uses: actions/cache@v2
+      uses: actions/cache@v4
       with:
         path: gum.zip
         key: ${{ runner.os }}-gum-${{ hashFiles('package/download-gum-corpus.sh') }}
