@@ -12,8 +12,8 @@ import os
 import os.path
 
 # Package meta-data
-VERSION = '3.1.1'
-CORE_VERSION = '3.1.1'  # graphANNIS core library version
+VERSION = '4.3.0'
+CORE_VERSION = '4.3.0'  # graphANNIS core library version
 
 CORE_FILES = {
     'linux-x86-64/libgraphannis.so': 'https://github.com/korpling/graphANNIS/releases/download/v' +
@@ -40,9 +40,9 @@ def replace_in_file(file, replacements):
 
 # Update version information in README.md
 replace_in_file("README.md", {
-                'graphANNIS core library version ([0-9]+\.[0-9]+\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
+                'graphANNIS core library version ([0-9]+\\.[0-9]+\\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
 replace_in_file("README_pypi.md", {
-                'graphANNIS core library version ([0-9]+\.[0-9]+\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
+                'graphANNIS core library version ([0-9]+\\.[0-9]+\\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
 
 with open('README_pypi.md') as f:
     long_description = f.read()
@@ -76,7 +76,7 @@ class update_changelog(distutils.cmd.Command):
         version_header = '## [{}] - {} '.format(
             VERSION, time.strftime("%Y-%m-%d"))
         replace_in_file('CHANGELOG.md', {
-                        '## \[Unreleased\]': '## [Unreleased]\n\n' + version_header})
+                        '## \\[Unreleased\\]': '## [Unreleased]\n\n' + version_header})
 
     def initialize_options(self):
         pass
