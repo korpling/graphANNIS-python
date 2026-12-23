@@ -28,7 +28,7 @@ This will automatically download the the graphANNIS binaries to the `graphannis/
 | Operating system       | `<platform>`  |
 |------------------------|---------------|
 | Linux (64 bit)         | linux-x86-64  |
-| MacOS X (64 bit)       | darwin-x86-64 |
+| MacOS X (64 bit)       | darwin-aarch64 |
 | Windows (64 bit)       | win32-x86-64  |
 
 You can change the `CORE_VERSION` field in the `setup.py` to use a different released version of graphANNIS.

@@ -20,7 +20,7 @@ CORE_FILES = {
     CORE_VERSION + '/libgraphannis.so',
     'win32-x86-64/graphannis.dll': 'https://github.com/korpling/graphANNIS/releases/download/v' +
     CORE_VERSION + '/graphannis.dll',
-    'darwin-x86-64/libgraphannis.dylib': 'https://github.com/korpling/graphANNIS/releases/download/v' +
+    'darwin-aarch64/libgraphannis.dylib': 'https://github.com/korpling/graphANNIS/releases/download/v' +
     CORE_VERSION + '/libgraphannis.dylib'
 }
 
