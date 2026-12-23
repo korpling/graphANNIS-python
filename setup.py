@@ -12,15 +12,15 @@ import os
 import os.path
 
 # Package meta-data
-VERSION = '3.1.1'
-CORE_VERSION = '3.1.1'  # graphANNIS core library version
+VERSION = '4.3.0'
+CORE_VERSION = '4.3.0'  # graphANNIS core library version
 
 CORE_FILES = {
     'linux-x86-64/libgraphannis.so': 'https://github.com/korpling/graphANNIS/releases/download/v' +
     CORE_VERSION + '/libgraphannis.so',
     'win32-x86-64/graphannis.dll': 'https://github.com/korpling/graphANNIS/releases/download/v' +
     CORE_VERSION + '/graphannis.dll',
-    'darwin-x86-64/libgraphannis.dylib': 'https://github.com/korpling/graphANNIS/releases/download/v' +
+    'darwin-aarch64/libgraphannis.dylib': 'https://github.com/korpling/graphANNIS/releases/download/v' +
     CORE_VERSION + '/libgraphannis.dylib'
 }
 
@@ -40,9 +40,9 @@ def replace_in_file(file, replacements):
 
 # Update version information in README.md
 replace_in_file("README.md", {
-                'graphANNIS core library version ([0-9]+\.[0-9]+\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
+                'graphANNIS core library version ([0-9]+\\.[0-9]+\\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
 replace_in_file("README_pypi.md", {
-                'graphANNIS core library version ([0-9]+\.[0-9]+\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
+                'graphANNIS core library version ([0-9]+\\.[0-9]+\\.[0-9]+)': 'graphANNIS core library version ' + CORE_VERSION})
 
 with open('README_pypi.md') as f:
     long_description = f.read()
@@ -76,7 +76,7 @@ class update_changelog(distutils.cmd.Command):
         version_header = '## [{}] - {} '.format(
             VERSION, time.strftime("%Y-%m-%d"))
         replace_in_file('CHANGELOG.md', {
-                        '## \[Unreleased\]': '## [Unreleased]\n\n' + version_header})
+                        '## \\[Unreleased\\]': '## [Unreleased]\n\n' + version_header})
 
     def initialize_options(self):
         pass
@@ -98,9 +98,10 @@ setup(name='graphannis',
       setup_requires=["cffi>=1.0.0"],
       cffi_modules=["package/graphannis_build.py:ffibuilder"],
       install_requires=["cffi>=1.0.0", "networkx"],
+      license=("Apache-2.0"),
+      license_files=["LICENSE"],
       classifiers=[
           "Programming Language :: Python :: 3.12",
-          "License :: OSI Approved :: Apache Software License",
           "Operating System :: POSIX :: Linux",
           "Operating System :: MacOS :: MacOS X",
           "Operating System :: Microsoft :: Windows"

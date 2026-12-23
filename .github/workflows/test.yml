@@ -25,9 +25,9 @@ jobs:
         path: gum.zip
         key: ${{ runner.os }}-gum-${{ hashFiles('package/download-gum-corpus.sh') }}
     - name: Install dependencies
-      run: pip install cffi networkx setuptools
-    - name: Run setup.py
-      run: python setup.py build
+      run: pip install cffi networkx setuptools build
+    - name: Build project
+      run: python -m build
     - name: Download GUM test corpus
       run: "./package/download-gum-corpus.sh"
     - name: Run documentation tests

@@ -21,7 +21,7 @@ if sys.maxsize > 2**32:
 
     elif platform.system() == "Darwin":
         lib_file_name = "libgraphannis.dylib"
-        system_id = "darwin-x86-64"
+        system_id = "darwin-aarch64"
 
     elif platform.system() == "Windows":
         lib_file_name = "graphannis.dll"
@@ -47,7 +47,7 @@ if shared_obj_file == None:
 
 if shared_obj_file == None:
     on_rtd = os.environ.get('READTHEDOCS') == 'True'
-    
+
     # ignore missing shared library when called to create the API documentation
     if on_rtd:
         CAPI = None

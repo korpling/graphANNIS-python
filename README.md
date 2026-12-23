@@ -2,7 +2,7 @@
 
 # graphANNIS Python Bindings
 
-GraphANNIS is a library for corpus linguistic queries and these are the Python bindings to **graphANNIS core library version 3.1.1**.
+GraphANNIS is a library for corpus linguistic queries and these are the Python bindings to **graphANNIS core library version 4.3.0**.
 
 
 ## How to use in your own scripts
@@ -20,7 +20,7 @@ You can view the [API documentation online](http://graphannis-python.readthedocs
 
 Install you the python packages locally (use Python3) for your current user (remove the `--user` to install it system-wide)
 ```
-python3 setup.py install --user
+python -m pip install --user . 
 ```
 
 This will automatically download the the graphANNIS binaries to the `graphannis/<platform>` folder, where platform is one of the following:
@@ -28,7 +28,7 @@ This will automatically download the the graphANNIS binaries to the `graphannis/
 | Operating system       | `<platform>`  |
 |------------------------|---------------|
 | Linux (64 bit)         | linux-x86-64  |
-| MacOS X (64 bit)       | darwin-x86-64 |
+| MacOS X (64 bit)       | darwin-aarch64 |
 | Windows (64 bit)       | win32-x86-64  |
 
 You can change the `CORE_VERSION` field in the `setup.py` to use a different released version of graphANNIS.

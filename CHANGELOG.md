@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Changed minimal Python version to 3.12
-
+- Update to graphANNIS 4.3.0
 
 ## [3.1.1] - 2024-02-29 
 
