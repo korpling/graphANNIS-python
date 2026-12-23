@@ -20,7 +20,7 @@ You can view the [API documentation online](http://graphannis-python.readthedocs
 
 Install you the python packages locally (use Python3) for your current user (remove the `--user` to install it system-wide)
 ```
-python3 setup.py install --user
+python -m pip install --user . 
 ```
 
 This will automatically download the the graphANNIS binaries to the `graphannis/<platform>` folder, where platform is one of the following:
