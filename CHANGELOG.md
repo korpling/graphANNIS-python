@@ -3,6 +3,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Changed minimal Python version to 3.12
+
+
 ## [3.1.1] - 2024-02-29 
 
 ### Changed
