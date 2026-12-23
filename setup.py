@@ -98,6 +98,8 @@ setup(name='graphannis',
       setup_requires=["cffi>=1.0.0"],
       cffi_modules=["package/graphannis_build.py:ffibuilder"],
       install_requires=["cffi>=1.0.0", "networkx"],
+      license=("Apache-2.0"),
+      license_files=("LICENSE"),
       classifiers=[
           "Programming Language :: Python :: 3.12",
           "License :: OSI Approved :: Apache Software License",
