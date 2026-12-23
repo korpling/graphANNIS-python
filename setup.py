@@ -99,7 +99,7 @@ setup(name='graphannis',
       cffi_modules=["package/graphannis_build.py:ffibuilder"],
       install_requires=["cffi>=1.0.0", "networkx"],
       classifiers=[
-          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.12",
           "License :: OSI Approved :: Apache Software License",
           "Operating System :: POSIX :: Linux",
           "Operating System :: MacOS :: MacOS X",
